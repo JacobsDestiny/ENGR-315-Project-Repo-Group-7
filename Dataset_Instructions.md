@@ -19,6 +19,8 @@ of Use.
 The download button for this dataset can be found to the far right after the file name and file size: **boardgames1.csv (32.78 MB)**
 <img width="717" height="94" alt="Screenshot 2026-11-13 210429" src="https://github.com/user-attachments/assets/1107bc56-526f-4c3c-962a-a0ae9236d7bd" />
 
-* Make sure to click the download button that is circled in the picture above, since the other download button next to *10 of 52 Columns* will only download the first 10 columns of the dataset
+* Make sure to click the download button that is circled in the picture above, since the other download button next to *10 of 52 Columns* will only download the first 10 columns of the dataset. Furthermore, do not change the title of the file since our code only works with the original title of the .csv file.
 
-## Step 4: Add the "dataset" Folder
+## Step 4: Add the "dataset" file
+When examining the code on your end of GitHub, make sure to add and include the **boardgames1.csv** file by either dragging and dropping it onto the GitHub, or adding it manually with the *Add File* button
+
