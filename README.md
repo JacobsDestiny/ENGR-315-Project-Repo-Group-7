@@ -36,11 +36,38 @@ For question 3, we will find the shapes of the normal distribution for the "weig
 
 
 ## Results
-
 ## Question 1: How have board games over time been suitable for families?
 
 ### Methodology
-In order to answer this question, we had to assign some subjective numerical values to the board game metrics that define a game. We examined the data from `minplayers`, `maxplayers`,``,``,``,``,
+In order to answer this question, we had to assign some subjective numerical values to the board game metrics that define a game. The data itself was not subjective, but the way we determined what would be the best for families is subjective. Our reasoning for selecting each criteria for the metrics are explained in the code for Question 1. 
+
+We examined the data from `minplayers`, `maxplayers`, `minplaytime`, `maxplaytime`, `minage`, `average`, and `avgweight`, and made different desireable criteria for each column. The closer the column is to that criteria, the higher their meassured "family value" score would be. This would be averaged for each unique value in the `yearpublished` column, and put on a graph that could help visualize the performance of the board games. 
+
+2 methods used to figure out this "family value" scores would be what we call the Rubric Method and the Multivariable Method:
+#### **The Rubric Method**
+The Rubric Method was used earlier in the process and involves comparing the different criterias we wanted to look at to see if it was in between what we were looking for. To put it simply, it gave a board games points based on the criteria that fit our family metrics, like a teacher using a rubric to score a student performance. For example:
+```
+#third criteria: player age rating (3 points max)
+    if row['minage'] == 10:
+        fam_value=fam_value+3 #add 3 if the age rating is exactly 10. 
+    elif row['minage'] >8 and row['minage']<12 and not row['minage']==10 :
+        fam_value=fam_value+1 #add 1 if the age rating is around 10 (but not exactly 10)
+    else:
+        fam_value=fam_value #noting happens if the age rating is not even close to 10
+```
+In these lines of code, we determiend that 10 and up was the best for a board game's age rating, giving it the maximum family score for this criteria. This was then repeated for the other columns, giving each board game a possible maximum score of 15. The average for each year was found and graphed in a line chart, showing the family score for board games throughout the ages. Using this method, we found that the highest family score was 10/15 and the lowest family score was a 0/15. 
+#### **The Multivariable Method**
+The Multivariable Method was created after learning about multivariable linear regression in class. We did not write our code to be a linear regression, rather we used the idea of a multivariable function to help with measuring the family scores across different criteria. Each criteria was assigned a variable to be later put into the multivariable equation and added together. Taking a look into the code,
+```
+    bx1= -3*abs(row['minplayers']-3)+5 #Here, 3 is the best value
+    bx3= -(1/10)*abs(row['minplaytime']-20) +5 #for this one and the next, I have changed the beginging coeficient to match the differences in the playtimes    
+    bx4= -(1/10)*abs(row['maxplaytime'] -60) +5 #The playtimes are different as everyone like to write it down in terms of tens of minutes (e.g. 30, 40, 50 minutes)
+    ...
+    fam_value = bx1+bx2+bx3+bx4+bx5+bx6+bx7 #heres the multivariable equation, which will determine the new multifamily score for all the board games
+```
+In these lines of code, the variables are assinging each criteria a unique way of measuring the family score. While each criteria can get a maximum of 10 points (either by itself or with a very similar criteria like minimum and maximum playtime), the further they stray away from our "family-friendly" metric, the score starts to drop, as seen with the negative absolute value functions that each column is being put through. This was done for each board game, with the possible maximum family score of 50 this time. Each variable was added up together to form that board game's family score, then was averaged for each year, and finally put onto a graph to show possible trends and relationships. Using this method, the highest family score was 33.5/50 and the lowest family score was a -296.625/50. 
+
+The graphs found using both methods (and a condensed version of each showing only values from 1800-2021) can be found in the "Figures" folder in the GitHub Repo. 
 
 
 ## Question 2: How consistent is the distribution of the game rankings when considering the game's average user rating?
@@ -115,12 +142,15 @@ For question 3,
 
 
 ## Individual Reflections
+Jhoel Chacon-Perez:
 
+Jacob Mitchell: 
 
+Mathias Chacon-Perez:
 
 ## References / Source files
 
 [1] Data repo: https://www.kaggle.com/datasets/extralime/20000-boardgames-dataset/data   
 [2] Board Game Geek (BGG): https://boardgamegeek.com/   
-[3] Project Proposal file: https://docs.google.com/document/d/1MiPtbqioRYVy6Vr_-MrIxCGHCek8KwtFG9M4FCeXsSw/edit?usp=sharing
+[3] Project Proposal file: https://docs.google.com/document/d/1MiPtbqioRYVy6Vr_-MrIxCGHCek8KwtFG9M4FCeXsSw/edit?usp=sharing \
 [4] Project Presentation file: https://docs.google.com/presentation/d/11yVNcMWu2ZuIrrioNuDQoWAOF04SD1-pvl8WcZ84nLk/edit?usp=sharing
