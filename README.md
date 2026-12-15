@@ -19,7 +19,7 @@ Throughout this project, we will ask questions about the dataset and try to expl
 ><p> Expected answer: We believe that the distributions won't be much different from an even distribution. We are looking to see if the distribution of the rankings of the board games is even and how different the rankings are from an even distribution; whether ratings are greater than, less than, or equal to the "expected" ratings of an even distribution. 
 
 
-> Question 3: What can the relationships of the distribution of the board game "weights" from different decades tell us? 
+> Question 3: What can the relationships of the distributions of the board game "weights" from different decades tell us? 
 ><p> Expected Answer: We believe that the relationships of the normal distributions of the weights of board games through certain periods of time would shift to being "easier" from the start as more board games are being developed, then start spreading out to different complexity levels as the board game space gets more diverse over time (and is suitable for harder and more complex games)
 
 From asking these questions, we benefit from the knowledge that our analysis can give us. For example, by answering question 1, we would learn the trend of the board gaming space and whether or not it goes in a predicted direction. Finding this could tell us possible trends for the future of board games. Answering question 2 could help us see the consistency of the BGG website and its rankings of the board games. We could see how different the rankings are from the user ratings of the board games on the website. By answering question 3, we would get a relationship from the complexities of the early board game space and compare it to the modern board gaming era. We could explain/infer what is happening based on the changes in the normal distributions of the complexities for each decade of board games. Just looking at the dataset tells us nothing compared to analyzing it for useful information.   
@@ -36,6 +36,12 @@ For question 3, we will find the shapes of the normal distribution for the "weig
 
 
 ## Results
+
+## Question 1: How have board games over time been suitable for families?
+
+### Methodology
+In order to answer this question, we had to assign some subjective numerical values to the board game metrics that define a game. We examined the data from `minplayers`, `maxplayers`,``,``,``,``,
+
 
 ## Question 2: How consistent is the distribution of the game rankings when considering the game's average user rating?
 
@@ -93,15 +99,22 @@ Alternative Hypothesis: Average user ratings do not follow a uniform distributio
 
 Since the p-value was less than 0.05, the null hypothesis was rejected. Average user ratings do not follow a uniform distribution. Of the games analyzed, 88.39% received ratings between 5 and below 8. The most common rating interval was 6 to below 7, containing 41.55% of the games.
 
-### Conclusions
+## Question 3: How consistent is the distribution of the game rankings when considering the game's average user rating?
 
-Our results did not support our initial expectation of a uniform distribution. Most board game ratings were concentrated between 5 and 8, with few games receiving extremely high or low ratings. The correlation and regression analyses demonstrated a strong relationship between board game rankings and average user ratings. However, some lower-ranked games still received high ratings, meaning that average user ratings alone do not fully explain board game rankings. Other factors, such as the number of user ratings, may influence rankings but were not examined in this analysis.
+### Methodology
+
+
 
 ## Conclusions
+For question 1,
+
+For question 2, our results did not support our initial expectation of a uniform distribution. Most board game ratings were concentrated between 5 and 8, with few games receiving extremely high or low ratings. The correlation and regression analyses demonstrated a strong relationship between board game rankings and average user ratings. However, some lower-ranked games still received high ratings, meaning that average user ratings alone do not fully explain board game rankings. Other factors, such as the number of user ratings, may influence rankings but were not examined in this analysis.
+
+For question 3,
 
 
 
-## Actions that need to be completed 
+## Individual Reflections
 
 
 
@@ -109,3 +122,5 @@ Our results did not support our initial expectation of a uniform distribution. M
 
 [1] Data repo: https://www.kaggle.com/datasets/extralime/20000-boardgames-dataset/data   
 [2] Board Game Geek (BGG): https://boardgamegeek.com/   
+[3] Project Proposal file: https://docs.google.com/document/d/1MiPtbqioRYVy6Vr_-MrIxCGHCek8KwtFG9M4FCeXsSw/edit?usp=sharing
+[4] Project Presentation file: https://docs.google.com/presentation/d/11yVNcMWu2ZuIrrioNuDQoWAOF04SD1-pvl8WcZ84nLk/edit?usp=sharing
