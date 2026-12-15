@@ -149,7 +149,10 @@ Before this class, I had very little coding experience. Now that I have some exp
 
 Jacob Mitchell: 
 
-Mathias Chacon-Perez:
+Mathias Chacon-Perez: During the beginning of this process, I was struggling to come up with ways on how to make interesting and thought-provoking questions for this dataset and I found this part of the process to be the most challenging. However, after working through it, the rest became a lot simpler than I realized since I had a solid understanding of how the relevant code works. I had a clear vision of how I wanted to approach solving my question. Something that surprised me was how long the code took, and how tedious writing it was, even though I was mainly copying and pasting lines of code and adjusting variables with each new line. I learned how to use probability density curves to visualize changes in patterns and how to make inferences using the plotted data. If I were given the chance to do it over again, I would include more code that would make the inferences for me; for example, I could add code that could tell when curves are similar and when there is a drastic shift in the shapes of the curves, so that more of my coding skills can be shown off. 
+
+Before this class, I only had a basic understanding of coding and how to use it to interpret data. Now, my knowledge of coding and data interpretation has definitely improved, and I feel confident in working on coding projects in the future. However, I feel as if my work habits have not improved as much as I would have preferred since I found myself working very close to the deadline and often turning in late or unsatisfactory work because I procrastinated. I understand that this is something I need to work on if I want to succeed in engineering, and I hope I can continue to improve in the future.
+
 
 ## References / Source files
 
