@@ -142,7 +142,9 @@ For question 3,
 
 
 ## Individual Reflections
-Jhoel Chacon-Perez:
+**Jhoel Chacon-Perez:** The overall process of analyzing our dataset was in both ways more challenging and easier than I thought, but for different reasons. I found that having more freedom with how to analyze this dataset was a bit more limiting, to me, than I thought. I was surprised that picking an appropriate question for this assignment and thinking of what type code to write would be the hardest parts of this project. I was stuck for a while on the brainstorming phase as I kept thinking of more ideas instead of picking a few and trying to see where it would go. After figuring out what type of question we were asking and how to approach each question using familiar coding skills, I had little problems making progress on the project. I learned that thinking ahead during the question forming phase would be important later on when I got stuck thinking of how to answer the questions we just made. If I were to do this again, I would give myself more time to settle on well-thought-out questions with some ideas on how to find the answers then and there. I would also repeatedly go back to the code to see if I can add more to it as the project would go on. 
+
+Before this class, I had very little coding experience. Now that I have some experience with coding for a whole semester, I can definately see an improvement in other related engineering skills, like being able to understand functions and looking back to trouble shoot something that has failed. I was worried that I wouldn't be able to understand the more complex topics, but I was able to see the logic in the code and understand the function of the code. I feel like coding will be implemented more and more into the world of engineering. Having this skill in my toolbox makes me feel relieved for any potential future engagement with coding in my career. 
 
 Jacob Mitchell: 
 
